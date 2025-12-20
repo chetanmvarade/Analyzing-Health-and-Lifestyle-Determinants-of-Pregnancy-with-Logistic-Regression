@@ -3,7 +3,7 @@ import statsmodels.api as sm
 from sklearn.impute import SimpleImputer
 
 # Load the dataset
-df = pd.read_csv("D:/pythonProject/Data_for_Project.csv")
+df = pd.read_csv("C:File_path")    # File path
 
 # Target variable is Abortion
 target = 'Abortion'
@@ -50,7 +50,7 @@ for predictor in predictors:
 print('#####################################################################################################')
 
 # Load the dataset
-df = pd.read_csv("D:/pythonProject/Data_for_Project.csv")
+df = pd.read_csv("C:File_path") 
 
 # Target variable Still Birth
 target = 'Still_Birth'
@@ -91,7 +91,7 @@ for predictor in predictors:
 print('##################################################################################################')
 
 # Load the dataset
-df = pd.read_csv("D:/pythonProject/Data_for_Project.csv")
+df = pd.read_csv("C:File_path") 
 
 # Target variable is Pregenent_Till_January_2019
 target = 'Pregenent_Till_January_2019'
@@ -145,7 +145,7 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 
 # Load dataset
-df = pd.read_csv("D:/pythonProject/Data_for_Project.csv")
+df = pd.read_csv("C:File_path") 
 
 # Convert target variable to string (if binary)
 df['Pregenent_Till_January_2019'] = df['Pregenent_Till_January_2019'].astype(str)
@@ -176,4 +176,5 @@ if len(variables) < len(axes):
 
 plt.tight_layout()
 plt.show()
+
 
